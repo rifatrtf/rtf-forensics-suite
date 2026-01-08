@@ -11,6 +11,24 @@ export const metadata: Metadata = {
   title: "RTF ANALYZER - Bangladesh Police",
   description: "Intelligence Analysis System for Bangladesh Police",
   generator: "v0.app",
+  openGraph: {
+    title: "RTF ANALYZER - Bangladesh Police",
+    description: "Intelligence Analysis System for Bangladesh Police",
+    images: [
+      {
+        url: "/logo.png",
+        width: 800,
+        height: 600,
+        alt: "RTF ANALYZER Logo",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "RTF ANALYZER - Bangladesh Police",
+    description: "Intelligence Analysis System for Bangladesh Police",
+    images: ["/logo.png"],
+  },
 }
 
 export default function RootLayout({
